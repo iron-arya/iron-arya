@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260"><rect width="1200" height="260" rx="36" fill="#F5F0E7"/>
+<circle cx="1050" cy="40" r="150" fill="#16B8B0" opacity=".25"/><circle cx="1120" cy="220" r="110" fill="#1465E8" opacity=".2"/>
+<text x="60" y="72" font-family="Arial" font-size="38" font-weight="700" fill="#17243A">Builder by curiosity, creator by craft.</text>
+<text x="60" y="125" font-family="Arial" font-size="26" fill="#444A55">I combine software, AI tools and visual storytelling to make</text>
+<text x="60" y="162" font-family="Arial" font-size="26" fill="#444A55">technical ideas clear, useful and engaging.</text>
+<rect x="60" y="195" width="300" height="42" rx="21" fill="#1465E8"/><text x="210" y="224" font-family="Arial" font-size="21" fill="white" text-anchor="middle">Open to internships</text>
+<rect x="385" y="195" width="300" height="42" rx="21" fill="#16B8B0"/><text x="535" y="224" font-family="Arial" font-size="21" fill="white" text-anchor="middle">Open to collaboration</text></svg>
